@@ -1,20 +1,56 @@
 # SISDB Store
 
-Página inicial do SISDB Store, projeto da empresa SISDB. O aplicativo serve para descobrir e instalar arquivos APK e para publicar aplicativos próprios, sempre respeitando as regras da comunidade.
-# SISDB Store
+<p align="center">
+  <strong>Descubra, instale e compartilhe aplicativos Android.</strong>
+</p>
 
-## Olá, pessoal! Sejam muito bem-vindos à SISDB Store!
+<p align="center">
+  <a href="https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases/latest">
+    <img src="https://img.shields.io/badge/BAIXAR%20SISDB%20STORE-V8.9-a5f36b?style=for-the-badge&labelColor=10150f" alt="Baixar SISDB Store V8.9">
+  </a>
+  <a href="https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases">
+    <img src="https://img.shields.io/badge/VER%20TODAS%20AS%20VERSÕES-Releases-29382e?style=for-the-badge" alt="Ver todas as versões">
+  </a>
+</p>
 
-A SISDB Store é um aplicativo da empresa SISDB feito para reunir, em um só lugar, pessoas que gostam de descobrir, instalar e compartilhar aplicativos Android. A ideia é tornar mais fácil conhecer novos apps, encontrar opções interessantes e acessar os arquivos disponibilizados para instalação no seu dispositivo.
+---
 
-Na SISDB Store, você pode explorar vários aplicativos publicados, escolher aqueles que deseja experimentar e instalar seus arquivos APK. Você também pode publicar seus próprios aplicativos para apresentá-los a outras pessoas e compartilhar seus projetos com a comunidade. Assim, a loja é um espaço tanto para quem procura novidades quanto para quem quer divulgar aquilo que criou.
+## Bem-vindo à SISDB Store!
 
-Ao instalar um aplicativo, confira se o arquivo veio de uma fonte confiável e preste atenção às permissões solicitadas pelo Android. Ao publicar, verifique se o aplicativo e os arquivos estão funcionando corretamente e se o conteúdo segue as regras da plataforma. Publicações que desrespeitem essas regras podem ser removidas e podem levar ao banimento da conta. Publique com responsabilidade para ajudar a manter a SISDB Store segura e agradável para todos.
+A **SISDB Store** é um aplicativo da empresa SISDB criado para reunir pessoas que gostam de descobrir, instalar e compartilhar aplicativos Android. A proposta é facilitar a busca por novos apps e oferecer um espaço para que desenvolvedores também possam divulgar seus próprios projetos.
 
-Explore os aplicativos, descubra novidades, instale seus favoritos e compartilhe seus próprios projetos. Esperamos que você aproveite a SISDB Store!
+Com a SISDB Store, você pode:
 
-## Download
+- **Descobrir aplicativos:** explore os aplicativos publicados na plataforma.
+- **Instalar apps:** acesse os arquivos disponibilizados pelos publicadores e instale no seu Android.
+- **Publicar projetos:** compartilhe seus próprios aplicativos com a comunidade.
 
-Baixe a versão V8.8 da SISDB Store pela página oficial de releases:
+## Baixe o aplicativo
 
-[**Release V8.8 — baixar APK**](https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases/tag/V8.8)
+A versão publicada mais recente que consta neste repositório é a **V8.9**.
+
+<p align="center">
+  <a href="https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases/latest">
+    <strong>➡️ ACESSAR RELEASES E BAIXAR APK</strong>
+  </a>
+</p>
+
+Na página de releases, abra a versão desejada e toque no arquivo APK para baixar. Depois, abra o arquivo no Android e siga as instruções do sistema para instalar.
+
+## Segurança e confiança
+
+O download é disponibilizado nas releases deste repositório do GitHub, para que você possa conferir a versão e o arquivo publicado pelo projeto. A SISDB Store busca oferecer um espaço organizado para descobrir e compartilhar aplicativos.
+
+**Importante:** estar hospedado no GitHub não é, por si só, uma certificação de segurança nem uma auditoria independente. Antes de instalar qualquer APK, confira quem publicou o arquivo, as permissões solicitadas e os avisos de segurança exibidos pelo Android. Publique apenas aplicativos legítimos e respeite as regras da comunidade; conteúdos inadequados podem ser removidos e podem resultar em banimento da conta.
+
+## Atualizações
+
+Consulte a página de [Releases](https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases) para acompanhar as novidades, correções e versões disponíveis.
+
+---
+
+<p align="center">
+  **SISDB Store** · Um projeto da empresa SISDB
+  <br>
+  Descubra. Instale. Compartilhe.
+</p>
