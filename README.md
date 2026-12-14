@@ -1,4 +1,6 @@
-# SISDB Store
+# SISDB Store – Loja de aplicativos Android
+
+**SISDB Store** é uma loja de aplicativos Android para descobrir, baixar, instalar e compartilhar apps. A plataforma também permite que desenvolvedores publiquem seus próprios aplicativos para outras pessoas encontrarem.
 
 <p align="center">
   <strong>Descubra, instale e compartilhe aplicativos Android.</strong>
@@ -15,23 +17,23 @@
 
 ---
 
-## Bem-vindo à SISDB Store!
+## O que é a SISDB Store?
 
-A **SISDB Store** é um aplicativo da empresa SISDB criado para reunir pessoas que gostam de descobrir, instalar e compartilhar aplicativos Android. A proposta é facilitar a busca por novos apps e oferecer um espaço para que desenvolvedores também possam divulgar seus próprios projetos.
+A **SISDB Store** é um aplicativo da empresa SISDB criado para reunir pessoas que gostam de descobrir, baixar e compartilhar aplicativos Android. É uma loja de apps para Android, com um espaço para encontrar novos aplicativos e para desenvolvedores divulgarem seus próprios projetos.
 
 Com a SISDB Store, você pode:
 
-- **Descobrir aplicativos:** explore os aplicativos publicados na plataforma.
-- **Instalar apps:** acesse os arquivos disponibilizados pelos publicadores e instale no seu Android.
-- **Publicar projetos:** compartilhe seus próprios aplicativos com a comunidade.
+- **Pesquisar e descobrir aplicativos:** encontre apps disponíveis na plataforma.
+- **Baixar e instalar apps Android:** acesse os arquivos disponibilizados pelos publicadores e instale no seu dispositivo.
+- **Publicar aplicativos:** compartilhe seus próprios projetos com a comunidade.
 
-## Baixe o aplicativo
+## Baixar SISDB Store APK
 
 A versão publicada mais recente que consta neste repositório é a **V8.9**.
 
 <p align="center">
   <a href="https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases/latest">
-    <strong>➡️ ACESSAR RELEASES E BAIXAR APK</strong>
+    <strong>➡️ BAIXAR SISDB STORE PARA ANDROID (APK)</strong>
   </a>
 </p>
 
@@ -43,9 +45,9 @@ O download é disponibilizado nas releases deste repositório do GitHub, para qu
 
 **Importante:** estar hospedado no GitHub não é, por si só, uma certificação de segurança nem uma auditoria independente. Antes de instalar qualquer APK, confira quem publicou o arquivo, as permissões solicitadas e os avisos de segurança exibidos pelo Android. Publique apenas aplicativos legítimos e respeite as regras da comunidade; conteúdos inadequados podem ser removidos e podem resultar em banimento da conta.
 
-## Atualizações
+## Atualizações da SISDB Store
 
-Consulte a página de [Releases](https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases) para acompanhar as novidades, correções e versões disponíveis.
+Consulte a página de [Releases da SISDB Store](https://github.com/modollonolidiogo-hash/sisdb-store-istalar/releases) para acompanhar as novidades, correções e versões disponíveis.
 
 ---
 
